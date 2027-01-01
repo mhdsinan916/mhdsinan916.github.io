@@ -645,11 +645,30 @@ section {
     display: block;
     margin: 0 auto;
 }
+
+.naukri-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .naukri-icon {
-    width: 28px;
-    height: 28px;
+    width: 75px;
+    height: 30px;
     object-fit: contain;
+    display: block;
+}
+.naukri-text {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
     border-radius: 4px;
+    background: #0074c8;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
 }
 
 .projects-grid {

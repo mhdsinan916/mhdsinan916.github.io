@@ -223,3 +223,33 @@ footer {
         padding: 55px 20px;
     }
 }
+.hero {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-image img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+    box-shadow: 0 0 30px #0284c755;
+}
+
+.hero-buttons {
+    margin-top: 25px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero-image img {
+        width: 210px;
+        height: 210px;
+    }
+}

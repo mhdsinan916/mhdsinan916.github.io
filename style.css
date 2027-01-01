@@ -645,18 +645,7 @@ section {
     display: block;
     margin: 0 auto;
 }
-/* Naukri Logo */
-.naukri-logo {
-    font-size: 19px;
-    font-weight: 800;
-    color: #0074c8;
-    letter-spacing: -1px;
-    display: inline-block;
-}
 
-.naukri-logo span {
-    color: #f58220;
-}
 
 .projects-grid {
     display: grid;

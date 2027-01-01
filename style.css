@@ -682,4 +682,14 @@ section {
         grid-template-columns: 1fr;
     }
 }
+.naukri-logo {
+    font-size: 19px;
+    font-weight: 800;
+    color: #0074c8;
+    letter-spacing: -1px;
+}
+
+.naukri-logo span {
+    color: #f58220;
+}
 

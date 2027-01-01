@@ -636,4 +636,12 @@ section {
 .scroll-top:hover {
     background: #ffffff;
 }
-
+.profile-photo {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+    display: block;
+    margin: 0 auto;
+}

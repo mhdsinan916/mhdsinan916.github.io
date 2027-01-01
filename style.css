@@ -692,7 +692,29 @@ section {
 .naukri-logo span {
     color: #f58220;
 }
+
 /* EDUCATION SECTION */
+#education .section-heading {
+    margin-bottom: 35px;
+}
+
+#education .section-heading span {
+    display: block;
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+#education .section-heading h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+}
+
 .education-container {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -711,35 +733,38 @@ section {
 
 .education-card:hover {
     transform: translateY(-6px);
+    border-color: var(--primary-color);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
 
 .education-icon {
-    width: 55px;
-    height: 55px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--primary-color);
-    color: white;
-    border-radius: 12px;
-    font-size: 25px;
+    width: auto;
+    height: auto;
+    display: block;
+    background: transparent;
+    color: var(--primary-color);
+    font-size: 30px;
     margin-bottom: 20px;
 }
 
 .education-card h3 {
     font-size: 19px;
+    font-weight: 700;
     margin-bottom: 12px;
+    color: #ffffff;
 }
 
 .education-card h4 {
     font-size: 16px;
+    font-weight: 600;
     margin-bottom: 8px;
+    color: #ffffff;
 }
 
 .education-card p {
     margin-bottom: 15px;
-    opacity: 0.8;
+    color: #aab7ca;
+    opacity: 1;
 }
 
 .education-year {
@@ -753,8 +778,13 @@ section {
 }
 
 @media (max-width: 768px) {
+    #education .section-heading h2 {
+        font-size: 30px;
+    }
+
     .education-container {
         grid-template-columns: 1fr;
     }
 }
+
 

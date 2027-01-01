@@ -645,25 +645,17 @@ section {
     display: block;
     margin: 0 auto;
 }
-/* Naukri Contact Icon */
-.naukri-text {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 22px;
-    height: 22px;
-    border-radius: 4px;
-    background: #0074c8;
-    color: white;
-    font-weight: bold;
-    font-size: 15px;
-    margin-right: 5px;
+/* Naukri Logo */
+.naukri-logo {
+    font-size: 19px;
+    font-weight: 800;
+    color: #0074c8;
+    letter-spacing: -1px;
+    display: inline-block;
 }
 
-.naukri-text {
-    color: #0074c8;
-    font-weight: 700;
-    font-size: 16px;
+.naukri-logo span {
+    color: #f58220;
 }
 
 .projects-grid {

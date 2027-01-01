@@ -692,52 +692,66 @@ section {
 .naukri-logo span {
     color: #f58220;
 }
-/* Education Section */
+/* EDUCATION SECTION */
 .education-container {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
-    margin-top: 30px;
+    margin-top: 35px;
 }
 
 .education-card {
     background: var(--card-bg);
     border: 1px solid var(--border-color);
-    border-radius: 12px;
-    padding: 25px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px;
+    padding: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
 }
 
 .education-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
 
-.education-card i {
-    font-size: 30px;
-    color: var(--primary-color);
-    margin-bottom: 15px;
+.education-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary-color);
+    color: white;
+    border-radius: 12px;
+    font-size: 25px;
+    margin-bottom: 20px;
 }
 
 .education-card h3 {
     font-size: 19px;
     margin-bottom: 12px;
-    line-height: 1.5;
+}
+
+.education-card h4 {
+    font-size: 16px;
+    margin-bottom: 8px;
 }
 
 .education-card p {
-    margin: 6px 0;
-    line-height: 1.6;
+    margin-bottom: 15px;
+    opacity: 0.8;
 }
 
-.education-card span {
+.education-year {
     display: inline-block;
-    margin-top: 15px;
+    padding: 7px 15px;
+    border-radius: 20px;
+    background: var(--primary-color);
+    color: white;
+    font-size: 13px;
     font-weight: 600;
-    color: var(--primary-color);
 }
 
-/* Responsive Design */
 @media (max-width: 768px) {
     .education-container {
         grid-template-columns: 1fr;
